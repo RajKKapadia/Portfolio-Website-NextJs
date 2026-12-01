@@ -9,6 +9,7 @@ export interface Project {
     problem: string
     outcome: string
     highlights: string[]
+    isNew?: boolean
 }
 
 export const projects: Project[] = [
@@ -23,6 +24,19 @@ export const projects: Project[] = [
         problem: "Make everyday calorie, macro, and exercise tracking conversational while keeping users in control of what gets saved.",
         outcome: "A live Telegram product with approval-based logging, personalized goals, daily and long-range summaries, local-time reminders, and an operational admin dashboard.",
         highlights: ["Text, photo, voice, and workout inputs", "Approval before logging", "Live product and Telegram bot"]
+    },
+    {
+        id: "real-estate-ai",
+        title: "Real Estate AI",
+        description: "The newest TrishiAI product, bringing applied AI to the real estate industry.",
+        url: "https://realestateai.trishiai.com",
+        technology: "Built by TrishiAI",
+        category: "AI Product",
+        role: "Founder and product lead",
+        problem: "Bring practical, everyday AI assistance to real estate work.",
+        outcome: "A new TrishiAI product in active development, with updates at realestateai.trishiai.com.",
+        highlights: ["Newest TrishiAI product", "Focused on real estate", "Follow progress at realestateai.trishiai.com"],
+        isNew: true
     },
     {
         id: "youtube-animation-generator",

@@ -6,7 +6,7 @@ import { zodResolver } from "@hookform/resolvers/zod"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
-import { ArrowUpRight, BriefcaseBusiness, Building2, Calendar, Factory, Globe2, Mail, MessageCircleMore, Send } from "lucide-react"
+import { ArrowUpRight, BriefcaseBusiness, Building2, Calendar, Factory, Globe2, House, Mail, MessageCircleMore, Send } from "lucide-react"
 import { useTransition } from "react"
 import { XIcon, YoutubeIcno } from "../icons"
 import { z } from "zod"
@@ -68,6 +68,11 @@ export function Contact() {
             icon: MessageCircleMore,
             href: profile.calorieBuddyUrl,
             text: "Calorie Buddy AI"
+        },
+        {
+            icon: House,
+            href: profile.realEstateAiUrl,
+            text: "Real Estate AI"
         },
         {
             icon: XIcon,
