@@ -1,7 +1,7 @@
 "use client"
 
 import { Calendar, Menu } from "lucide-react"
-import { Badge } from "@/components/ui/badge"
+import { Logo } from "@/components/layout/Logo"
 import { Button, buttonVariants } from "@/components/ui/button"
 import {
     NavigationMenu,
@@ -39,9 +39,7 @@ export function Navbar() {
                 <div className="flex items-center justify-between h-16">
                     <Button asChild variant="ghost" className="h-auto p-0 hover:bg-transparent">
                         <Link href="/" className="flex items-center gap-3">
-                            <Badge className="size-9 rounded-md p-0 text-sm font-bold">
-                                RK
-                            </Badge>
+                            <Logo />
                             <span className="hidden text-left leading-tight sm:block">
                                 <span className="block text-sm font-semibold">Raj Kapadia</span>
                                 <span className="block text-xs text-muted-foreground">AI consulting</span>
