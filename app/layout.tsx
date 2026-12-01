@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: 'Raj Kapadia - AI Agent Engineer, TrishiAI Founder and Calorie Buddy AI Creator',
-  description: 'Raj Kapadia builds production-ready AI agents, conversational systems, and full-stack AI products. Founder of TrishiAI and creator of Calorie Buddy AI.',
+  description: 'Raj Kapadia builds production-ready AI agents, conversational systems, and full-stack AI products. Founder of TrishiAI, creator of Calorie Buddy AI, and now building Real Estate AI.',
   alternates: {
     canonical: 'https://rajkapadia.com',
   },

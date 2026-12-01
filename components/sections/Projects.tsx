@@ -51,6 +51,11 @@ export function Projects() {
                     Featured
                     </Badge>
                   )}
+                  {project.isNew && (
+                    <Badge variant="secondary" className="text-sky-700 dark:text-sky-300">
+                    New
+                    </Badge>
+                  )}
                 </div>
                 <div className="space-y-3">
                   <CardTitle>
